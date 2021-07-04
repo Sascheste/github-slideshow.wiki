@@ -1,5 +1,7 @@
-Suppose this is the header# 
+#Homepage
 
-Suppose this is the sub-header## 
+##Section 1
 
-And this the subsub### 
+Absolutely random text
+
+##Section 2 
